@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contemporary Artists / თანამედროვე მხატვრები</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:ital,wght@0,300;0,400;1,300&family=BPG+Nino+Mkhedruli&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="logo" data-i18n="logo">FORM & VOID</a>
+      <nav class="main-nav">
+        <a href="#artists" data-i18n="nav_artists">Artists</a>
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div class="controls">
+        <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+          <span class="lang-label">GE</span>
+        </button>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="toggle-icon">
+            <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+              <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+            </svg>
+            <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+          </span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <nav>
+      <a href="#artists" data-i18n="nav_artists" class="mobile-link">Artists</a>
+      <a href="#about" data-i18n="nav_about" class="mobile-link">About</a>
+      <a href="#contact" data-i18n="nav_contact" class="mobile-link">Contact</a>
+    </nav>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <span class="hero-label" data-i18n="hero_label">Contemporary Art</span>
+        <h1 class="hero-title">
+          <span class="line" data-i18n="hero_line1">Vision</span>
+          <span class="line italic" data-i18n="hero_line2">Beyond</span>
+          <span class="line" data-i18n="hero_line3">Boundaries</span>
+        </h1>
+        <p class="hero-desc" data-i18n="hero_desc">
+          Exploring the minds and masterworks of artists who redefine the visual language of our time.
+        </p>
+        <a href="#artists" class="cta-btn" data-i18n="hero_cta">Discover Artists</a>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-img-wrap">
+          <img src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?w=800&q=80" alt="Contemporary Art" />
+          <div class="img-caption" data-i18n="hero_img_caption">Installation View, 2023</div>
+        </div>
+        <div class="hero-stat">
+          <span class="stat-num">04</span>
+          <span class="stat-label" data-i18n="stat_label">Featured Artists</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-ticker">
+      <div class="ticker-track">
+        <span>Yayoi Kusama &nbsp;·&nbsp; Banksy &nbsp;·&nbsp; Olafur Eliasson &nbsp;·&nbsp; Jeff Koons &nbsp;·&nbsp; Contemporary Art &nbsp;·&nbsp; </span>
+        <span>Yayoi Kusama &nbsp;·&nbsp; Banksy &nbsp;·&nbsp; Olafur Eliasson &nbsp;·&nbsp; Jeff Koons &nbsp;·&nbsp; Contemporary Art &nbsp;·&nbsp; </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTISTS SECTION -->
+  <section class="artists-section" id="artists">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <h2 data-i18n="section_artists">Featured Artists</h2>
+    </div>
+    <div class="artists-grid" id="artistsGrid">
+      <!-- Rendered by JS -->
+    </div>
+  </section>
+
+  <!-- ARTIST MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="artistModal">
+      <button class="modal-close" id="modalClose" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+      <div class="modal-inner" id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- ABOUT SECTION -->
+  <section class="about-section" id="about">
+    <div class="about-inner">
+      <div class="about-text">
+        <span class="section-num">02</span>
+        <h2 data-i18n="section_about">About</h2>
+        <p data-i18n="about_p1">
+          Form & Void is a curated digital space dedicated to contemporary visual artists whose work challenges perception, disrupts convention, and opens dialogue between art and its audience.
+        </p>
+        <p data-i18n="about_p2">
+          We believe that great art is not merely observed — it is experienced. Each artist featured here represents a distinct universe of thought, materiality, and meaning.
+        </p>
+      </div>
+      <div class="about-visual">
+        <img src="https://images.unsplash.com/photo-1541367777708-7905fe3296c0?w=700&q=80" alt="Gallery" />
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE SECTION -->
+  <section class="quote-section">
+    <blockquote>
+      <span class="quote-mark">"</span>
+      <p data-i18n="quote_text">Art is not what you see, but what you make others see.</p>
+      <cite data-i18n="quote_author">— Edgar Degas</cite>
+    </blockquote>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section" id="contact">
+    <div class="contact-inner">
+      <span class="section-num">03</span>
+      <h2 data-i18n="section_contact">Contact</h2>
+      <p data-i18n="contact_desc">For inquiries, collaborations, or submissions.</p>
+      <a href="mailto:hello@formandvoid.art" class="contact-email">hello@formandvoid.art</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="logo">FORM & VOID</span>
+      <span class="footer-copy" data-i18n="footer_copy">© 2024 All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
